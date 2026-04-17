@@ -1,6 +1,13 @@
 # Philosophy & Vision
 
-## Why This Exists
+## Credits
+
+This idea, architecture, and vision was conceived by **[sandikodev](https://github.com/sandikodev)** — founder of [PT Koneksi Jaringan Indonesia](https://konxc.space) — as part of building a scalable digital backbone for institutions and organizations across Indonesia.
+
+The workspace-as-seed model, the orchestrator-tenant pattern, and the role-as-first-class-citizen philosophy all originate from real operational experience managing multi-site infrastructure for schools, agencies, and digital teams.
+
+> *"Access is a function of identity × role × context — not just membership."*
+> — sandikodev
 
 Most access control tools are built around **tools** — who has access to this repo, this server, this dashboard. We think that's backwards.
 

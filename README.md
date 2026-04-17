@@ -116,6 +116,12 @@ bun run dev
 
 ---
 
+## Credits
+
+Conceived and architected by **[sandikodev](https://github.com/sandikodev)** — founder of [PT Koneksi Jaringan Indonesia](https://konxc.space).
+
+---
+
 ## License
 
 MIT
